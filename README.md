@@ -80,8 +80,6 @@ Python bağımlılıklarının kurulması ve analizlerin gerçekleştirilmesi i�
     python -m pip install -r requirements.txt
     python run_all.py
 
-Veri kaynağı ve doğrulama kapsamı için [veri açıklamalarına](data/PROVENANCE.md) bakınız.
-
 ## Geliştirici
 
 **Alperen Haydar Işık**  
