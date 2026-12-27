@@ -1,0 +1,5 @@
+digraph G {
+graph [rankdir=LR,bgcolor=white,pad=.12,nodesep=.28,ranksep=.4]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,fillcolor="#eef4f9",color="#385873",margin=".14,.09"]
+edge [fontname="DejaVu Sans",fontsize=10,color="#385873",arrowsize=.7]
+a [label="4 × AA\n6 V nominal"];b [label="Regülatör\n5 V"]; c [label="STM32F407\nDiscovery"];d [label="DRV8833\nAIN2 ve BIN2 → GND"];e [label="İki DC motor\nİleri sürüş"];f [label="LIS302DL\n400 Hz"];g [label="microSD\n3,3 V"];a->b;b->c [label="5 V"];b->d [label="VM = 5 V"];f->c [label="SPI1"];c->d [label="İki PWM"];d->e;c->g [label="SPI2"]; }

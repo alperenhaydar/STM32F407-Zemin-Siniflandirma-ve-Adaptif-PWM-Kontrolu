@@ -1,0 +1,6 @@
+digraph G {
+graph [rankdir=LR,pad=.1,nodesep=.16,ranksep=.28]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=13,margin=".12,.12",fillcolor="#eef4f9",color="#385873"]
+edge [color="#385873",arrowsize=.75]
+"LIS302DL\n400 Hz" -> "Z ekseni\n400 örnek" -> "7 öznitelik\nÖlçekleme" -> "Doğrusal SVM\n3 puan" -> "Ardışık\n2 karar" -> "PWM rampası\nİki motor"
+}
